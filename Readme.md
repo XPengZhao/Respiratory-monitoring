@@ -1,3 +1,5 @@
+
+
 # 基于无线电的呼吸监测
 
 ## 1. 硬件型号与特点
@@ -9,6 +11,8 @@ The X4 is an Impulse Radar Transceiver System on Chip (SoC) combining a 7.29/8.7
 Novelda’s XeThru X4 is an ultra wide band (UWB) impulse radar chip. It provides product developers with sub-mm movement sensing accuracy at distances from 0 to 25 meters depending on target size.
 
 ### 1.2 X4M03
+
+Python examples for the X4M03 are included under `Source Code/X4M03`.
 
 
 
@@ -204,4 +208,4 @@ The pulse that X4 transmits is configurable within two different bands. The lowe
 
 ### 4.1 Environment
 
-Pulse-Doppler begins with coherent pulses transmitted through an antenna or transducer. There is no modulation on the transmit pulse. Each pulse is a perfectly clean slice of a perfect coherent tone. The coherent tone is produced by the local oscillator. There can be dozens of transmit pulses between the antenna and the reflector. In a hostile environment, there can be millions of other reflections from slow moving or stationary objects. Transmit pulses are sent at the pulse repetition frequency. 
+Pulse-Doppler begins with coherent pulses transmitted through an antenna or transducer. There is no modulation on the transmit pulse. Each pulse is a perfectly clean slice of a perfect coherent tone. The coherent tone is produced by the local oscillator. There can be dozens of transmit pulses between the antenna and the reflector. In a hostile environment, there can be millions of other reflections from slow moving or stationary objects. Transmit pulses are sent at the pulse repetition frequency.
